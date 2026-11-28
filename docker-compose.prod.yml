@@ -1,0 +1,8 @@
+# Direct HTTPS: docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d --build
+# Put fullchain.pem and privkey.pem into ./deploy/certs/ first.
+services:
+  web:
+    ports: !override ["80:80", "443:443"]
+    volumes: !override
+      - ./deploy/nginx.tls.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./deploy/certs:/etc/ssl/sams:ro

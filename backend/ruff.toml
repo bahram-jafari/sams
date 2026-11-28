@@ -1,0 +1,7 @@
+line-length = 130
+target-version = "py312"
+[lint]
+select = ["E", "F", "I"]
+ignore = ["E501"]
+[lint.per-file-ignores]
+"config/settings_test.py" = ["F403", "F405"]

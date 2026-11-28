@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+db.sqlite3
+backend/media_private/
+node_modules/
+dist/
+deploy/certs/
+.pytest_cache/
